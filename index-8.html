@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakesh Sir | Online NEET Coaching, Mumbai</title>
+<meta name="description" content="Online NEET coaching for Class 11, Class 12 and dropper students by experienced Physics, Chemistry and Biology teachers. Mumbai.">
+<style>
+:root{--bg:#f7f9fc;--surface:#fff;--text:#14213d;--muted:#5a6578;--accent:#0f8b8d;--navy:#14213d;--line:#dde4ee;--tint:#e6f3f3}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1626;--surface:#16213a;--text:#eaf0fa;--muted:#a9b6cc;--accent:#3cc4c6;--navy:#0a1120;--line:#27344f;--tint:#12304a}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.2}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+section{padding:60px 0}
+h2{font-size:clamp(1.6rem,4vw,2.1rem);margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:28px;max-width:600px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:10}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font:700 1.15rem Georgia,serif;text-decoration:none;color:var(--text)}
+.links{display:flex;gap:20px;list-style:none;padding:0;font-size:.95rem}
+.links a{text-decoration:none;color:var(--muted)}
+.links a:hover{color:var(--accent)}
+#burger{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 12px;font-size:1rem}
+@media(max-width:720px){#burger{display:block}.links{display:none;position:absolute;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;padding:16px 20px;border-bottom:1px solid var(--line)}.links.open{display:flex}}
+.hero{padding:84px 0 64px;background:linear-gradient(150deg,var(--navy),#1d4e6b);color:#fff}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:4px 14px;font-size:.85rem;margin-bottom:18px}
+.hero h1{font-size:clamp(2rem,6vw,3.3rem);max-width:700px}
+.hero p{max-width:560px;margin:16px 0 26px;color:#d6e2f0;font-size:1.1rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;border:0;font:600 1rem system-ui,sans-serif;cursor:pointer}
+.btn.ghost{background:none;border:2px solid #fff;margin-left:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:-34px;position:relative}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;text-align:center}
+.stat b{display:block;font:700 1.5rem Georgia,serif;color:var(--accent)}
+.stat span{font-size:.88rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card h3{margin-bottom:6px}
+.card p,.card li{color:var(--muted);font-size:.94rem}
+.card ul{padding-left:18px;margin:10px 0 16px}
+.chip{display:inline-block;background:var(--tint);color:var(--accent);font-size:.78rem;font-weight:600;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.num{width:42px;height:42px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font:700 1.1rem Georgia,serif;margin-bottom:12px}
+.alt{background:var(--tint)}
+.steps{counter-reset:s;display:grid;gap:14px}
+.step{display:flex;gap:14px;align-items:flex-start}
+.step::before{counter-increment:s;content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:var(--muted)}
+form{display:grid;gap:12px;max-width:520px}
+label{font-size:.9rem;color:var(--muted)}
+input,select,textarea{width:100%;padding:12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:720px){.two{grid-template-columns:1fr}}
+#msg{color:var(--accent);font-weight:600}
+footer{padding:26px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:.88rem}
+.fab{position:fixed;right:16px;bottom:16px;z-index:20;background:#1f9d55;color:#fff;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+#top-btn{position:fixed;left:16px;bottom:16px;z-index:20;width:44px;height:44px;border-radius:50%;border:0;background:var(--navy);color:#fff;font-size:1.2rem;cursor:pointer;display:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.syl h3{font-size:1.1rem}.syl h4{font-size:.85rem;color:var(--accent);margin:10px 0 2px;text-transform:uppercase;letter-spacing:.04em}
+.syl li{font-size:.9rem}
+.contact-line{margin:16px 0;font-size:1.05rem}
+.contact-line a{color:var(--accent);font-weight:700}
+footer{padding-bottom:80px}
+.rv{opacity:0;transform:translateY(18px);transition:.6s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#top">Rakesh Sir</a>
+  <button id="burger" aria-label="Menu" aria-expanded="false">Menu</button>
+  <ul class="links" id="links">
+    <li><a href="#batches">Batches</a></li><li><a href="#subjects">Subjects</a></li><li><a href="#about">About</a></li>
+    <li><a href="#syllabus">Syllabus</a></li><li><a href="#how">How to join</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <span class="tag">Online classes &middot; Mumbai</span>
+  <h1>NEET preparation, taught by teachers with 10+ years of experience.</h1>
+  <p>Focused online batches for Class 11, Class 12 and dropper students, with a dedicated, qualified teacher for each of Physics, Chemistry and Biology.</p>
+  <a class="btn" href="#contact">Enquire Now</a><a class="btn ghost" href="#batches">View Batches</a>
+</div></div>
+
+<div class="wrap stats rv">
+  <div class="stat"><b>3</b><span>Batches</span></div>
+  <div class="stat"><b>3</b><span>Subject experts</span></div>
+  <div class="stat"><b>10+ yrs</b><span>Teaching experience</span></div>
+  <div class="stat"><b>Online</b><span>Learn from home</span></div>
+</div>
+
+<section id="why" class="alt"><div class="wrap rv">
+  <h2>Why Learn With Us</h2><p class="sub">What you can count on.</p>
+  <div class="grid">
+    <div class="card"><h3>Learn from home</h3><p>All classes are online, so there is no travel and you can study from anywhere.</p></div>
+    <div class="card"><h3>Three subject specialists</h3><p>Physics, Chemistry and Biology are each taught by a dedicated, qualified teacher.</p></div>
+    <div class="card"><h3>10+ years of experience</h3><p>Our teachers have 10, 12 and 15+ years of teaching experience.</p></div>
+  </div>
+</div></section>
+
+<section id="batches"><div class="wrap rv">
+  <h2>Our Batches</h2><p class="sub">Pick the batch that matches your current stage, then enquire for details.</p>
+  <div class="grid" id="bg"></div>
+</div></section>
+
+<section id="subjects" class="alt"><div class="wrap rv">
+  <h2>Three Subjects, Three Specialists</h2><p class="sub">Each subject is taught by a separate qualified teacher with over 10 years of experience.</p>
+  <div class="grid" id="sg"></div>
+</div></section>
+
+<section id="about"><div class="wrap two rv">
+  <div><h2>About the Classes</h2>
+  <p style="color:var(--muted)">Rakesh Sir's NEET coaching is based in Mumbai and runs entirely online, so students can learn from home without travel. The faculty covers Physics, Chemistry and Biology, and every teacher has more than ten years of experience.</p></div>
+  <div class="card"><h3>Who is it for?</h3><ul><li>Class 11 students starting early</li><li>Class 12 students balancing boards and NEET</li><li>Droppers aiming for another attempt</li></ul></div>
+</div></section>
+
+<section id="how" class="alt"><div class="wrap rv">
+  <h2>How to Join</h2><p class="sub">Getting started takes three simple steps.</p>
+  <div class="steps">
+    <div class="step"><div><b>Send an enquiry</b><br><span style="color:var(--muted)">Fill the form below. It opens WhatsApp with your details ready to send.</span></div></div>
+    <div class="step"><div><b>Talk to us</b><br><span style="color:var(--muted)">We'll share the batch details and the joining process.</span></div></div>
+    <div class="step"><div><b>Start learning</b><br><span style="color:var(--muted)">Join the online class and begin your batch.</span></div></div>
+  </div>
+</div></section>
+
+<section id="syllabus"><div class="wrap rv">
+  <h2>NEET Syllabus Overview</h2><p class="sub">A summary of the main areas of Classes 11 and 12 tested in NEET. Refer to the official NTA syllabus for the complete list.</p>
+  <div class="grid syl">
+    <div class="card"><h3>Physics</h3><ul><li>Kinematics and laws of motion</li><li>Work, energy and rotational motion</li><li>Gravitation, fluids and thermodynamics</li><li>Oscillations and waves</li><li>Electrostatics and current electricity</li><li>Magnetism, EMI and AC</li><li>Optics and modern physics</li></ul></div>
+    <div class="card"><h3>Chemistry</h3><h4>Physical</h4><ul><li>Atomic structure, equilibrium, thermodynamics, kinetics, electrochemistry</li></ul><h4>Inorganic</h4><ul><li>Periodic table, chemical bonding, block elements, coordination compounds</li></ul><h4>Organic</h4><ul><li>GOC, hydrocarbons, functional groups, biomolecules</li></ul></div>
+    <div class="card"><h3>Biology</h3><ul><li>Diversity of living organisms</li><li>Cell structure and function</li><li>Plant and human physiology</li><li>Reproduction</li><li>Genetics and evolution</li><li>Biotechnology</li><li>Ecology and environment</li></ul></div>
+  </div>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap rv">
+  <h2>Frequently Asked Questions</h2><p class="sub">Tap a question to open it.</p>
+  <details><summary>Are the classes online or offline?</summary><p>All batches are conducted online.</p></details>
+  <details><summary>Which students can join?</summary><p>Class 11, Class 12 and dropper students preparing for NEET.</p></details>
+  <details><summary>Who teaches the subjects?</summary><p>Physics, Chemistry and Biology are taught by Rakesh Sir, Ranjeet Sir and Ganesh Sir, each qualified and with 10+ years of experience.</p></details>
+  <details><summary>How do I get batch details?</summary><p>Send an enquiry and we will share the batch details with you.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap two rv">
+  <div><h2>Enquire About a Batch</h2><p class="sub">Fill in your details and send them to us on WhatsApp.</p>
+  <p class="contact-line">Call or WhatsApp: <a href="tel:+919811311519">+91 98113 11519</a></p>
+  <a class="btn" href="https://wa.me/919811311519" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  <p style="color:var(--muted);margin-top:14px">Location: Mumbai (classes are online)</p></div>
+  <form id="f">
+    <div><label for="n">Student name</label><input id="n" required></div>
+    <div><label for="p">Phone number</label><input id="p" type="tel" required pattern="[0-9+ ]{10,15}"></div>
+    <div><label for="b">Batch</label><select id="b"><option>Class 11 Batch</option><option>Class 12 Batch</option><option>Dropper Batch</option></select></div>
+    <div><label for="m">Message (optional)</label><textarea id="m" rows="3"></textarea></div>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+    <p id="msg" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<a class="fab" href="https://wa.me/919811311519" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+<button id="top-btn" aria-label="Back to top">&uarr;</button>
+<footer><div class="wrap">&copy; <span id="yr"></span> Rakesh Sir NEET Coaching, Mumbai &middot; Website created as a course project</div></footer>
+
+<script>
+// ===== EDIT WITH CONFIRMED DETAILS FROM RAKESH SIR =====
+const CFG = {
+  whatsapp: "919811311519",
+  batches: [
+    {t:"Class 11 Batch",c:"Foundation",d:"Build strong NEET fundamentals from the start.",l:["Physics, Chemistry, Biology","Online live classes","Enquire for batch details"]},
+    {t:"Class 12 Batch",c:"Core preparation",d:"Cover the full syllabus alongside your board exams.",l:["Physics, Chemistry, Biology","Online live classes","Enquire for batch details"]},
+    {t:"Dropper Batch",c:"Intensive",d:"A dedicated batch for students taking another attempt.",l:["Physics, Chemistry, Biology","Online live classes","Enquire for batch details"]}
+  ],
+  subjects: [
+    // NOTE: subject-to-teacher order is an assumption; swap names here if needed
+    ["Physics","Taught by Rakesh Sir, qualified, with 10+ years of experience."],
+    ["Chemistry","Taught by Ranjeet Sir, qualified, with 12+ years of experience."],
+    ["Biology","Taught by Ganesh Sir, qualified, with 15+ years of experience."]
+  ]
+};
+// =========================================================
+const $=s=>document.querySelector(s);
+$("#yr").textContent=new Date().getFullYear();
+$("#bg").innerHTML=CFG.batches.map(b=>`<div class="card"><span class="chip">${b.c}</span><h3>${b.t}</h3><p>${b.d}</p><ul>${b.l.map(x=>`<li>${x}</li>`).join("")}</ul><a class="btn" href="#contact" data-b="${b.t}">Enquire</a></div>`).join("");
+$("#sg").innerHTML=CFG.subjects.map(s=>`<div class="card"><div class="num">${s[0][0]}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+$("#bg").addEventListener("click",e=>{if(e.target.dataset.b)$("#b").value=e.target.dataset.b});
+$("#f").addEventListener("submit",e=>{
+  e.preventDefault();
+  const t=`Hello Rakesh Sir, I'm interested in the ${$("#b").value}. Student: ${$("#n").value}, Phone: ${$("#p").value}. ${$("#m").value}`;
+  window.open(`https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(t)}`,"_blank");
+  $("#msg").textContent="Opening WhatsApp with your enquiry...";
+  e.target.reset();
+});
+$("#burger").onclick=()=>{const o=$("#links").classList.toggle("open");$("#burger").setAttribute("aria-expanded",o)};
+$("#links").onclick=e=>{if(e.target.tagName==="A")$("#links").classList.remove("open")};
+const tb=$("#top-btn");
+tb.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+addEventListener("scroll",()=>{tb.style.display=scrollY>500?"block":"none"},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
